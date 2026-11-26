@@ -1,4 +1,4 @@
-## Hi 👋, I'm M.AneesNawaz
+## Hi , I'm M.AneesNawaz
 
 <!--
 **c1ph3r-labs369/c1ph3r-labs369** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
