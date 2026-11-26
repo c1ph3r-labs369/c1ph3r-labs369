@@ -1,7 +1,7 @@
-## Hi there 👋
+## Hi 👋, I'm M.AneesNawaz
 
 <!--
-**cipher-labs369/cipher-labs369** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**c1ph3r-labs369/c1ph3r-labs369** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
 
